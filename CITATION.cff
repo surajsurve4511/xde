@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Financial Insights Assistant (xde) in your research or software, please cite it using the metadata below."
+title: "Financial Insights Assistant (xde)"
+version: 0.1.0
+date-released: 2026-12-02
+authors:
+  - family-names: "Surve"
+    given-names: "Suraj Prakash"
+    alias: "surajsurve4511"
+repository-code: "https://github.com/surajsurve4511/xde"
+license: "AGPL-3.0-or-later"
